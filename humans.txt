@@ -1,11 +1,29 @@
 /* TEAM */
-Digital marketing consultant: Farsana N
+Name: Farsana N
+Role: Digital marketing consultant, Meta ads and Google Ads expert, SEO expert, web designer and AI full stack developer
+Site: https://farsanaa.in/
 Contact: sanafarsana001 [at] gmail.com
 LinkedIn: https://www.linkedin.com/in/farsanan
-From: Thiruvananthapuram, Kerala, India
+Instagram: https://www.instagram.com/farsana.in_
+From: Thiruvananthapuram (Trivandrum), Kerala, India
+
+/* SERVICES */
+Meta ads: https://farsanaa.in/meta-ads-expert-kerala/
+Google Ads: https://farsanaa.in/google-ads-expert-kerala/
+SEO: https://farsanaa.in/seo-expert-kerala/
+Social media marketing: https://farsanaa.in/social-media-marketing-kerala/
+Influencer marketing: https://farsanaa.in/influencer-marketing-expert-kerala/
+Website development: https://farsanaa.in/website-development-kerala/
+AI development: https://farsanaa.in/ai-solutions-developer-kerala/
+
+/* PRODUCTS */
+Scoutly, SEO management workspace: https://scoutly.sanafarsana001.workers.dev/
+Camply, ad management for agencies: https://camply.sanafarsana001.workers.dev/
 
 /* SITE */
-Last update: 2026/10/20
+Last update: 2026/11/29
 Language: English
-Standards: HTML5, CSS3
+Standards: HTML5, CSS3, schema.org structured data
+Components: Google Tag Manager, Google Analytics
 Software: Hand-written HTML, CSS and JavaScript; hosted on Cloudflare Workers
+AI summary: https://farsanaa.in/llms.txt
