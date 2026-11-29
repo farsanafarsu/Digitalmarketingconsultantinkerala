@@ -168,14 +168,29 @@ try{
   Array.prototype.forEach.call(h1.childNodes,function(n){
     if(n.nodeName==='BR'){frag.appendChild(document.createElement('br'));return}
     var cls=n.nodeType===1?n.className:'';
+    // the coloured line after the break becomes one smaller sub-line, so its words sit in their own box
+    var box=frag;
+    if(cls&&n.previousSibling&&(n.previousSibling.nodeName==='BR'||(n.previousSibling.nodeType===3&&!n.previousSibling.textContent.trim()&&n.previousSibling.previousSibling&&n.previousSibling.previousSibling.nodeName==='BR'))){box=document.createElement('span');box.className='h1sub';frag.appendChild(box)}
     n.textContent.split(/\s+/).filter(Boolean).forEach(function(t){
       var w=document.createElement('span'); w.className='w';
       var i=document.createElement('span'); i.className='wi'+(cls?' '+cls:''); i.textContent=t;
-      w.appendChild(i); frag.appendChild(w); frag.appendChild(document.createTextNode(' '));
+      w.appendChild(i); box.appendChild(w); box.appendChild(document.createTextNode(' '));
     });
   });
   h1.setAttribute('aria-label',h1.textContent.replace(/\s+/g,' ').trim());
   h1.textContent=''; h1.appendChild(frag);
+  // one gradient across the whole sub-line instead of restarting on every word
+  var sub=h1.querySelector('.h1sub');
+  function paintSub(){
+    if(!sub) return;
+    var sw=sub.offsetWidth;
+    Array.prototype.forEach.call(sub.querySelectorAll('.wi'),function(el){
+      el.style.backgroundSize=sw+'px 100%';
+      el.style.backgroundPosition=(-(el.parentNode.offsetLeft-sub.offsetLeft))+'px 0';
+    });
+  }
+  paintSub(); window.addEventListener('resize',paintSub);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(paintSub);
   var words=Array.prototype.slice.call(h1.querySelectorAll('.wi'));
 
 
