@@ -76,7 +76,7 @@ Existing URLs were kept, not renamed. Renaming `-specialist-` to `-expert-` woul
 | `/google-ads-expert-kerala/` | Google Ads expert in Kerala | …in Trivandrum, PPC, search ads | Google Ads Expert in Kerala \| Search & Call Ads \| Farsana | Google ads specialist in Kerala | Service, FAQPage, BreadcrumbList |
 | `/seo-expert-kerala/` | SEO expert in Kerala | SEO expert Trivandrum, technical/local SEO, SEO audit, AEO, GEO | SEO Expert in Kerala \| Local & Technical SEO \| Farsana | SEO specialist in Kerala | Service, FAQPage, BreadcrumbList |
 | `/social-media-marketing-kerala/` (new) | social media marketing expert Kerala | social media manager Trivandrum | Social Media Marketing Expert in Kerala \| Farsana | Social media marketing in Kerala | Service, FAQPage, BreadcrumbList |
-| `/influencer-marketing-kerala/` | influencer marketing in Kerala | consultant, Trivandrum, Malayalam creators | Influencer Marketing in Kerala \| Malayalam Creators \| Farsana | Influencer marketing in Kerala | Service, FAQPage, BreadcrumbList |
+| `/influencer-marketing-expert-kerala/` | influencer marketing in Kerala | consultant, Trivandrum, Malayalam creators | Influencer Marketing in Kerala \| Malayalam Creators \| Farsana | Influencer marketing in Kerala | Service, FAQPage, BreadcrumbList |
 | `/ai-solutions-developer-kerala/` | AI solutions developer Kerala | AI chatbots, automation | AI Solutions Developer in Kerala \| Chatbots \| Farsana | AI solutions developer in Kerala | Service, FAQPage, BreadcrumbList |
 | `/case-studies/` | Meta ads case studies Kerala | results, proof | Meta Ads Case Studies from Kerala \| Real Results \| Farsana | Thirteen Meta ads case studies. Sixty-one campaigns. Every number from Ads Manager. | CollectionPage, BreadcrumbList |
 
@@ -119,7 +119,7 @@ No design, colours, fonts or existing sections were removed.
 | /google-ads-expert-kerala/ | Google Ads Expert in Kerala \| Search & Call Ads \| Farsana | Google ads specialist in Kerala. Search, Performance Max and call campaigns, with negative keywords and conversion tracking set up before a rupee is spent. |
 | /seo-expert-kerala/ | SEO Expert in Kerala \| Local & Technical SEO \| Farsana | SEO expert in Kerala, based in Trivandrum. Technical and on-page SEO, local SEO and Google Business Profile, plus AEO and GEO, with monthly reporting. |
 | /social-media-marketing-kerala/ | Social Media Marketing Expert in Kerala \| Farsana | Social media marketing in Kerala by a Trivandrum-based consultant: content plans, Reels, Malayalam and English posts and monthly reports. |
-| /influencer-marketing-kerala/ | Influencer Marketing in Kerala \| Malayalam Creators \| Farsana | Influencer marketing in Kerala. A dashboard of 10,000+ influencers across every niche, reach checked before you pay, and every creator tracked to enquiries. |
+| /influencer-marketing-expert-kerala/ | Influencer Marketing in Kerala \| Malayalam Creators \| Farsana | Influencer marketing in Kerala. A dashboard of 10,000+ influencers across every niche, reach checked before you pay, and every creator tracked to enquiries. |
 | /ai-solutions-developer-kerala/ | AI Solutions Developer in Kerala \| Chatbots \| Farsana | AI solutions developer in Kerala: AI chatbots for your website and WhatsApp, lead follow-up automation and custom machine learning models in Python. |
 | /case-studies/ | Meta Ads Case Studies from Kerala \| Real Results \| Farsana | 13 Meta ads case studies from Kerala and the Gulf: 2,477 conversations and 3,023 calls, with every number taken from Ads Manager screenshots. |
 

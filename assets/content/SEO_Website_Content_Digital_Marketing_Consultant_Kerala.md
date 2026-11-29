@@ -43,7 +43,7 @@ One page targets one main keyword. The homepage takes "digital marketing consult
 | `/seo-expert-in-kerala/` | SEO expert in Kerala | freelance SEO consultant Kerala, local SEO, GMB optimization, Google Business Profile, AEO, GEO, AI search optimization |
 | `/social-media-marketing-kerala/` | Social media marketing in Kerala | SMM expert Kerala, Instagram marketing, social media manager, content calendar, reels |
 | `/paid-ads/` | Paid ads expert in Kerala | performance marketing consultant, Google Ads expert in Kerala, Meta Ads expert in Kerala, TikTok ads, LinkedIn ads, Reddit ads, ChatGPT ads |
-| `/influencer-marketing-kerala/` | Influencer marketing in Kerala | Malayalam influencer campaigns, Instagram creator marketing, micro influencers Kerala |
+| `/influencer-marketing-expert-kerala/` | Influencer marketing in Kerala | Malayalam influencer campaigns, Instagram creator marketing, micro influencers Kerala |
 | `/about/` | Your name + digital marketer | BSc Computer Science, MCA, 4 years experience |
 
 Search volumes are not in this doc. Check each keyword in Google Keyword Planner before you build the service pages, and drop any that show no searches.
@@ -136,7 +136,7 @@ Leads and sales from Meta, Google, TikTok, ChatGPT, LinkedIn and Reddit ads. Tra
 
 Link text: Paid ads expert in Kerala
 
-**Influencer Marketing** (card links to `/influencer-marketing-kerala/`)
+**Influencer Marketing** (card links to `/influencer-marketing-expert-kerala/`)
 
 Kerala creators whose followers buy, matched to your brand. You get a shortlist, a brief, fixed deliverables and tracked results.
 
@@ -225,7 +225,7 @@ Four landing pages, one per service card on the homepage. Each runs 1,000 to 1,5
 | `/seo-expert-in-kerala/` | SEO Expert in Kerala \| GMB, AEO & GEO \| [Name] | SEO Expert in Kerala for Businesses That Want to Be Found | On-page and technical SEO · GMB optimization (Google Business Profile) · AEO, Answer Engine Optimization · GEO, Generative Engine Optimization |
 | `/social-media-marketing-kerala/` | Social Media Marketing in Kerala \| SMM Expert \| [Name] | Social Media Marketing in Kerala That Builds a Following | Strategy and content calendar · Reels and creatives · Page management and replies · Monthly growth report |
 | `/paid-ads/` | Paid Ads Expert in Kerala \| Meta, Google & More \| [Name] | Paid Ads Expert in Kerala Focused on Cost Per Lead | Meta Ads · Google Ads · TikTok Ads · ChatGPT Ads · LinkedIn Ads · Reddit Ads |
-| `/influencer-marketing-kerala/` | Influencer Marketing in Kerala \| Creator Campaigns \| [Name] | Influencer Marketing in Kerala With Tracked Results | Creator shortlisting · Campaign brief · Content approval · Tracking and reporting |
+| `/influencer-marketing-expert-kerala/` | Influencer Marketing in Kerala \| Creator Campaigns \| [Name] | Influencer Marketing in Kerala With Tracked Results | Creator shortlisting · Campaign brief · Content approval · Tracking and reporting |
 
 Intro lines for the six Paid Ads sections:
 

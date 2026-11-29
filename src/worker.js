@@ -46,6 +46,12 @@ export default {
       url.pathname = "/" + moved[1] + "-expert-kerala" + (moved[2] && moved[2] !== "/index.html" ? moved[2] : "/");
       return Response.redirect(url.toString(), 301);
     }
+    // The influencer page moved to an "-expert-" address on 29 Nov 2026.
+    const inf = url.pathname.match(/^\/influencer-marketing-kerala(\/.*)?$/);
+    if (inf) {
+      url.pathname = "/influencer-marketing-expert-kerala" + (inf[1] && inf[1] !== "/index.html" ? inf[1] : "/");
+      return Response.redirect(url.toString(), 301);
+    }
 
     // Google's verification file must return 200 at its exact .html URL,
     // not the asset server's redirect to the extensionless path.
