@@ -209,6 +209,10 @@ h1 br+.your{display:block}
 .you.top .rk{color:var(--white)}
 .you.top .tag{opacity:1;transform:none}
 
+.kw{display:none}
+.scrolly .kw{display:block;position:absolute;z-index:3;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 24px);top:clamp(88px,12svh,130px);margin:0;padding:16px clamp(20px,4vw,64px);border-radius:999px;background:radial-gradient(closest-side,#fff 72%,rgba(255,255,255,.9) 86%,rgba(255,255,255,0));text-align:center;font-family:var(--display);font-weight:700;font-size:clamp(1.05rem,1.4vw + .6rem,2rem);line-height:1.2;letter-spacing:-.03em;color:#0a0d1f;pointer-events:none}
+.scrolly .kw span{display:block;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (max-height:520px) and (orientation:landscape){.scrolly .kw{display:none}}
 .scrolly .hint{display:flex;position:absolute;z-index:3;left:0;right:0;bottom:clamp(20px,4svh,40px);justify-content:center;gap:.7em;font-size:.82rem;letter-spacing:.08em;color:var(--muted)}
 .hint i{font-style:normal;animation:bob 1.4s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(5px)}}
