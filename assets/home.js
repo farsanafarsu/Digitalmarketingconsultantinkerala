@@ -159,7 +159,7 @@ try{
   var QUERY='digital marketing consultant in kerala';
   var $=function(id){return document.getElementById(id)};
   var track=$('track'), pin=$('pin'), nav=$('nav'), col=$('col'), typed=$('typed'), rowsEl=$('rows'), you=$('you');
-  var flood=$('flood'), hint=$('hint'), kwEl=$('kw'), prog=$('prog'), sub=$('sub'), cta=$('cta');
+  var flood=$('flood'), hint=$('hint'), prog=$('prog'), sub=$('sub'), cta=$('cta');
   var caps=$('caps').children, comps=Array.prototype.slice.call(rowsEl.querySelectorAll('.rowx:not(.you)'));
   var svc=Array.prototype.slice.call(pin.querySelectorAll('.svc li')); // the hero's own list only (none at present); never the Services section
 
@@ -217,7 +217,7 @@ try{
     var sc=p<.15?'01 — the search':p<.425?'02 — the climb':p<.6?'03 — the click':p<.78?'04 — the enquiries':'05 — found';
     if(scn.textContent!==sc) scn.textContent=sc;
     $('edger').style.opacity=((p>.2&&p<.62)||q>.3)?0:1;
-    hint.style.opacity=1-seg(p,0,.05); if(kwEl) kwEl.style.opacity=1-seg(p,0,.05);
+    hint.style.opacity=1-seg(p,0,.05);
 
     // 1. typing
     var n=Math.round(seg(p,.02,.15)*QUERY.length);
