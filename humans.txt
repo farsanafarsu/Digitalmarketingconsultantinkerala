@@ -19,6 +19,7 @@ AI development: https://farsanaa.in/ai-solutions-developer-kerala/
 /* PRODUCTS */
 Scoutly, SEO management workspace: https://scoutly.sanafarsana001.workers.dev/
 Camply, ad management for agencies: https://camply.sanafarsana001.workers.dev/
+Creatrix, influencer database for agencies: https://creatrix-opal.vercel.app/
 
 /* SITE */
 Last update: 2026/11/29
